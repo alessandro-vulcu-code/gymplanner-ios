@@ -8,6 +8,15 @@
       "localizedDescription": "Piani di allenamento, registrazione delle serie, timer e storico.",
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "12",
+          "date": "2026-12-11T14:34:02+00:00",
+          "downloadURL": "https://github.com/alessandro-vulcu-code/gymplanner-ios/releases/download/v1.0.8/GymPlanner-1.0.8-12-unsigned.ipa",
+          "size": 9515186,
+          "sha256": "548665e3beb776940252bdb6320e437b186f592980021911cae0c788d0c11100",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "11",
           "date": "2026-11-23T09:56:18+00:00",
